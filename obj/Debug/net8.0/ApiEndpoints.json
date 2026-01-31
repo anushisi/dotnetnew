@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "newcrudApp.Controllers.StudentsController",
+    "Method": "Register",
+    "RelativePath": "api/students/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "newcrudApp.Models.StudentRegister",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
